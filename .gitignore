@@ -9,3 +9,8 @@ __pycache__/
 Thumbs.db
 .vscode/
 .idea/
+
+# Supplied curriculum PDFs and blank template (kept locally, not submitted)
+*.pdf
+Task 1/validation-template.csv
+

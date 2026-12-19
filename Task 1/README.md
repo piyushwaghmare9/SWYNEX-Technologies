@@ -16,7 +16,6 @@ This submission prepares a demand-forecasting time series from fictional practic
 |---|---|
 | `practice-data.csv` | Original supplied practice input (160 records, 4 fields; preserved unmodified) |
 | `data-dictionary.csv` | Original supplied schema & units reference (preserved unmodified) |
-| `validation-template.csv` | Original supplied validation template (preserved unmodified) |
 | `ASSUMPTIONS.md` | Initial work file documenting input schema, constraints, and causal assumptions prior to transformation |
 | `prepare_time_series.py` | Reproducible Python CLI pipeline (`load_and_validate_csv` -> `prepare_clean_series` -> outputs) |
 | `outputs/clean-series.csv` | **Primary deliverable (`Clean series`)** generated from `practice-data.csv` (160 rows sorted by `(sku, date)`) |
