@@ -1,0 +1,11 @@
+# Python / pytest artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
